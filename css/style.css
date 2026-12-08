@@ -117,10 +117,11 @@ nav a:hover { color: var(--accent); }
 /* ---------- 6. Projects: auto-fit grid wraps by itself, no media query needed ---------- */
 .projects { list-style: none; padding: 0; display: grid; gap: 1.25rem;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
-.projects li { border-left: 3px solid var(--line); padding-left: 1rem; }
+.projects li { border-left: 3px solid var(--line); padding-left: 1rem; display: flex; flex-direction: column; }
 .projects h3 { margin: 0; font-size: 1.15rem; }
 .projects p { margin: .25rem 0 .5rem; color: var(--muted); }
 /* Notes on a project card: smaller than the normal text, so a long note does not stretch the card */
+.projects .chips { margin-top: auto; padding-top: .6rem; } /* buttons sit at the bottom of every card, so they line up across a row */
 .projects .note { font-size: .8rem; line-height: 1.35; margin: .15rem 0 .4rem; max-width: none; }
 .status { font-weight: 600; }
 
